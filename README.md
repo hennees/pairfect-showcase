@@ -13,14 +13,18 @@ extracted and open-sourced, see below.
   <img src="docs/screenshots/02.png" width="150">
   <img src="docs/screenshots/03.png" width="150">
   <img src="docs/screenshots/04.png" width="150">
+  <img src="docs/screenshots/05.png" width="150">
 </p>
 <p align="center">
-  <img src="docs/screenshots/05.png" width="150">
   <img src="docs/screenshots/06.png" width="150">
   <img src="docs/screenshots/07.png" width="150">
+  <img src="docs/screenshots/08.png" width="150">
+  <img src="docs/screenshots/09.png" width="150">
 </p>
 
-<p align="center"><sub>Onboarding · a memory with video and place · the daily question · plans and dreams · calendar with quick actions · the shared 3D map · pairing, in dark theme</sub></p>
+<p align="center"><sub>Onboarding · the shared dashboard · a memory with video and place · the daily question · plans and dreams · calendar with quick actions · the 3D map of places visited · pairing in dark theme · the invite screen</sub></p>
+
+<p align="center"><sub><i>Names, addresses and pairing codes are redacted in these screenshots.</i></sub></p>
 
 ## Scale
 
