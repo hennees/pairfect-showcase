@@ -8,7 +8,14 @@ master's degree and a job, since October 2025.
 infrastructure, so the repository stays private. One component has been
 extracted and open-sourced, see below.
 
-*Screenshots to follow.*
+<p align="center">
+  <img src="docs/screenshots/01.png" width="230">
+  <img src="docs/screenshots/02.png" width="230">
+  <img src="docs/screenshots/03.png" width="230">
+  <img src="docs/screenshots/04.png" width="230">
+</p>
+
+<p align="center"><sub>Onboarding · plans and dreams · the shared map · pairing, in dark theme</sub></p>
 
 ## Scale
 
