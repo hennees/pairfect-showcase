@@ -9,13 +9,18 @@ infrastructure, so the repository stays private. One component has been
 extracted and open-sourced, see below.
 
 <p align="center">
-  <img src="docs/screenshots/01.png" width="230">
-  <img src="docs/screenshots/02.png" width="230">
-  <img src="docs/screenshots/03.png" width="230">
-  <img src="docs/screenshots/04.png" width="230">
+  <img src="docs/screenshots/01.png" width="150">
+  <img src="docs/screenshots/02.png" width="150">
+  <img src="docs/screenshots/03.png" width="150">
+  <img src="docs/screenshots/04.png" width="150">
+</p>
+<p align="center">
+  <img src="docs/screenshots/05.png" width="150">
+  <img src="docs/screenshots/06.png" width="150">
+  <img src="docs/screenshots/07.png" width="150">
 </p>
 
-<p align="center"><sub>Onboarding · plans and dreams · the shared map · pairing, in dark theme</sub></p>
+<p align="center"><sub>Onboarding · a memory with video and place · the daily question · plans and dreams · calendar with quick actions · the shared 3D map · pairing, in dark theme</sub></p>
 
 ## Scale
 
